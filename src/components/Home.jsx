@@ -32,7 +32,7 @@ import veruj from '../images/veruj.jpg'
 import ImageModal from './ImageModal';
 import AnimatedCard from './Department/AnimatedCard';
 import maticaPetak from '../images/maticaPetak.jpg'
-
+import osmi from '../images/osmi.jpg'
 import cobbis from '../images/cobbis.webp';
 import matica from '../images/matica.webp';
 import narodna from '../images/narodna.webp';
@@ -830,7 +830,7 @@ const Home = () => {
 
                    <div className="upcoming-date">
                           <strong>
-             4. децембар
+             4. и 8. децембар
                     </strong>
 
 
@@ -908,7 +908,36 @@ const Home = () => {
         <FaSearchPlus />
       </div>
     </div>
+    <div
+      className="compact-event-image"
+      onClick={() =>
+        handleImageClick(
+          osmi,
+          'Осми'
+        )
+      }
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleImageClick(
+            osmi,
+            'Осми'
+          );
+        }
+      }}
+    >
+      <img
+        src={osmi}
+        alt="Осми — 8. децембар"
+        loading="lazy"
+      />
 
+      <div className="image-zoom">
+        <FaSearchPlus />
+      </div>
+    </div>
     
   </div>
   
