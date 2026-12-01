@@ -39,6 +39,7 @@ import Project from './components/AboutAs/Project';
 import PosterProject from './components/AboutAs/PosterProject';
 import MisionAndVision from './components/AboutAs/MisionAndVision';
 import Stojkovic from './components/AboutAs/Stojkovic';
+import Saradnja from './components/AboutAs/Saradnja';
 
 import {
   FaEnvelope,
@@ -346,6 +347,14 @@ function InnerApp() {
                       onClick={closeMenu}
                     >
                       Конкурс
+                    </NavDropdown.Item>
+
+                    <NavDropdown.Item
+                      as={Link}
+                      to="/saradnja-biblioteke"
+                      onClick={closeMenu}
+                    >
+                      Сарадња
                     </NavDropdown.Item>
 
                   </NavDropdown>
@@ -739,6 +748,16 @@ function InnerApp() {
 
 
             <Route
+              path="/saradnja-biblioteke"
+              element={
+                <AnimatedPage>
+                  <Saradnja />
+                </AnimatedPage>
+              }
+            />
+
+
+            <Route
               path="/atanasije-stojkovic"
               element={
                 <AnimatedPage>
@@ -944,6 +963,17 @@ function InnerApp() {
               element={
                 <Navigate
                   to="/vizija-misija-biblioteke"
+                  replace
+                />
+              }
+            />
+
+
+            <Route
+              path="/сарадња-библиотеке"
+              element={
+                <Navigate
+                  to="/saradnja-biblioteke"
                   replace
                 />
               }

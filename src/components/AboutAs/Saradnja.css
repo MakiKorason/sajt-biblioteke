@@ -1,0 +1,43 @@
+.saradnja-portrait {
+  width: 100%;
+  height: auto;
+  max-height: 720px;
+  object-fit: contain;
+  background: #f5eee3;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 22px 55px rgba(50, 35, 15, 0.13);
+}
+
+.saradnja-photo {
+  height: 360px;
+  cursor: pointer;
+}
+
+.saradnja-pair {
+  grid-template-columns: 1fr 1fr;
+}
+
+.saradnja-block {
+  margin-top: 48px;
+}
+
+.saradnja-link {
+  color: #9b712d;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.saradnja-link:hover {
+  color: #6d4e18;
+}
+
+@media (max-width: 767px) {
+  .saradnja-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .saradnja-photo {
+    height: 260px;
+  }
+}

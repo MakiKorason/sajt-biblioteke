@@ -274,10 +274,106 @@ export const stojkovicCopy = {
     altNewTestament: "Nuevo Testamento – traducción de Atanasije Stojković",
     altAward: "Premio Atanasije Stojković a la primera novela inédita",
   },
+
+  de: {
+    pageTitle: "Atanasije Stojković (1773–1832)",
+    pageDescription:
+      "Atanasije Stojković, serbischer Wissenschaftler und Schriftsteller aus Ruma, Professor und Rektor der Universität Charkiw, Verfasser des ersten Physik-Lehrbuchs in serbischer Sprache.",
+    heroLabel: "STADTBIBLIOTHEK „ATANASIJE STOJKOVIĆ“",
+    heroFirst: "Atanasije",
+    heroLast: "Stojković",
+    heroLead:
+      "1773–1832. Serbischer Wissenschaftler und Schriftsteller aus Ruma, Professor und Rektor der Universität Charkiw, einer der ersten Serben mit großen Anerkennungen im Osten und im Westen.",
+    lifeEyebrow: "LEBEN UND AUSBILDUNG",
+    lifeTitle: "Von Ruma nach Göttingen und Charkiw",
+    life: [
+      "Atanasije Stojković wurde am 20. September 1773 in Ruma geboren. Er war zugleich einer der ersten Serben, die im Westen große Anerkennung fanden. In Russland war er als Professor und Rektor der Universität Charkiw hoch geschätzt. In Charkiw lehrte er am Lehrstuhl für Physik und wurde zweimal zum Rektor gewählt.",
+      "In seiner Heimatstadt legte er den Grundstein für das Wissen, das ihm später hohe Ehren in den alten deutschen Universitätsstädten Göttingen und Jena einbrachte. Im 18. Jahrhundert zählte das Serbische Gymnasium in Ruma zu den frühesten Elementarschulen; Atanasije Stojković war einer seiner Schüler.",
+      "Nach Abschluss der Schule in Ruma wollte er seine Ausbildung im Ausland fortsetzen. In Szeged schloss er die Philosophie, das heißt die 7. und 8. Klasse des Gymnasiums, mit ausgezeichnetem Erfolg ab. Trotz schwieriger Verhältnisse und mangelnder Mittel schrieb er sich in die Rechtsabteilung der Preßburger Akademie ein. Metropolit Stratimirović sandte ihm finanzielle Hilfe, und im Jahr 1796 suchte Stojković Wohltäter, die ihm den Aufenthalt in Deutschland ermöglichen würden.",
+      "Es gelang ihm, 300 Forint für das Studium in Göttingen zu erhalten, wo er 1799 in Philosophie promovierte. Göttingen war damals eine der besten Universitäten Europas, mit einem besonders starken Lehrstuhl für Naturwissenschaften. Zur selben Zeit studierte dort auch der sogenannte „Fürst der Mathematiker“, Gauß.",
+      "Stojković zeigte Interesse an Physik, Mathematik und Geschichte und beschäftigte sich auch mit Dichtung. Nach der Promotion wurde er 1802 Mitglied der berühmten Göttinger Gesellschaft. Kurze Zeit hielt er sich auch in Wien auf, wo er Dositej Obradović kennenlernte, auf dessen Anregung hin er sein dreibändiges Werk Physik schrieb, das er den Lehrern aus Ruma widmete. Die Zeit, in der er schuf, wird in der serbischen Literatur als Dositej-Epoche bezeichnet.",
+    ],
+    yearsTitle: "WICHTIGE JAHRE",
+    years: [
+      { year: "1773", text: "Geboren am 20. September in Ruma." },
+      { year: "1799", text: "Promotion in Philosophie in Göttingen." },
+      {
+        year: "1801–1803",
+        text: "Veröffentlicht die dreibändige Physik in Ofen (Buda).",
+      },
+      {
+        year: "1802",
+        text: "Der Roman Aristid und Natalija und die Mitgliedschaft in der Göttinger Gesellschaft.",
+      },
+      {
+        year: "1807",
+        text: "Ein Buch über Meteoriten, das erste seiner Art in der Welt.",
+      },
+      {
+        year: "1815",
+        text: "Erhält vom russischen Zaren Besitzungen in Bessarabien.",
+      },
+      { year: "1828", text: "Mitglied der Russischen Akademie." },
+    ],
+    mottoLabel: "MOTTO",
+    mottoQuote:
+      "„Alle wissen davon, jeder ein wenig, und niemand genug.“",
+    mottoSource:
+      "Lateinisches Motto aus dem Werk „Über die Luftsteine und ihren Ursprung“ (1807)",
+    physicsEyebrow: "PHYSIK",
+    physicsTitle: "Das erste Physik-Lehrbuch in serbischer Sprache",
+    physics: [
+      "Stojkovićs Hauptwerk Physik, auf dessen Titelseite steht, dass es „in einfacher Sprache für das slawenoserbische Volk geschrieben“ sei, ist das erste Physik-Lehrbuch auf Serbisch. Bis dahin gab es in der serbischen Literatur keine Bücher dieser Art. Es erschien in Ofen (dem heutigen Budapest) 1801, 1802 und 1803 in drei Bänden.",
+      "Zum Zeitpunkt seines Erscheinens war Vuk Karadžić gerade 13 Jahre alt geworden; später geriet Stojković mit ihm wegen der Übersetzung des Neuen Testaments in Konflikt. Stojkovićs Übersetzung des Neuen Testaments ins Slawenoserbische ist die einzige derartige Übersetzung, die die Serben besitzen.",
+      "Die Physik ist nicht ins moderne Serbisch übersetzt worden. Ihr Erscheinen war ein Ereignis von europäischer Tragweite, denn ein solches Buch hatten damals selbst aufgeklärtere Völker in Europa nicht. Der Begriff Physik umfasste die Naturlehre und alle Naturwissenschaften außer der Chemie.",
+      "Stojković war sich des Aberglaubens in Europa bewusst, besonders unter den Serben, und rief in der Physik die Leser zum Kampf dagegen auf. Bei der Arbeit am Werk prägte er auch neue Wörter, weshalb das Buch ein Begriffsregister enthält. Es gab 1.262 Subskribenten, und insgesamt wurden 1.851 Exemplare verkauft.",
+      "Den größten Teil seines Lebens verbrachte er in Russland, schrieb wissenschaftliche Arbeiten auf Russisch und verfasste ein Physik-Lehrbuch auf Russisch für Studierende an russischen Universitäten.",
+    ],
+    astroEyebrow: "ASTRONOMIE",
+    astroTitle: "Das erste Buch über Meteoriten weltweit",
+    astroLead:
+      "In Russland wurde er als Wissenschaftler vor allem für seine Arbeiten zur Astronomie geschätzt.",
+    astro: [
+      "Das Werk „Über die Luftsteine und ihren Ursprung“ gilt als das erste Buch über Meteoriten weltweit; seine Veröffentlichung beeinflusste die Entwicklung der russischen Meteoritik. Es erschien 1807.",
+      "Aufgrund des Themas und der Bearbeitung dieses Buches wurde ein Hügel in Sibirien, in der Tungusien, Stojković-Hügel genannt. Den Namen gab der russische Erforscher des Tunguska-Meteoriten, Leonid Kulik.",
+      "Die Tunguska-Explosion ereignete sich am 30. Juni 1908. Sie verwüstete 2.000 Quadratmeter Taiga und fällte etwa 80 Millionen Bäume. Sie bleibt die stärkste Explosion dieser Art, die in der Geschichte verzeichnet wurde, und setzte nach manchen Schätzungen etwa 185-mal mehr Energie frei als die Atombombe, die auf Hiroshima abgeworfen wurde.",
+    ],
+    litEyebrow: "LITERATUR",
+    litTitle: "Wortkünstler und der erste serbische Roman",
+    lit: [
+      "Stojković zog es stets in die Heimat zurück, wovon das Gedicht „Ode an die Quelle von Borkovac“ zeugt, das der Quelle am Borkovac gewidmet ist. Der vollständige Text erschien in der Zeitschrift Javor. Milorad Pavić schätzte seine Gedichte hoch und meinte, dass Stojkovićs Beitrag zur Entwicklung des Hexameters in der serbischen Dichtung besondere Aufmerksamkeit verdiene.",
+      "Im Jahr 1800 veröffentlichte er in Ofen ein Werk, dessen Gattung bis heute umstritten ist – ob Roman, philosophische Abhandlung oder philosophischer Roman. Es handelt sich um „Kandor oder die Offenbarung der ägyptischen Geheimnisse“. Kandor bedeutet im Lateinischen Aufrichtigkeit; der Titel erinnert an Voltaires Candide, mit dem Unterschied, dass Voltaire das französische und Atanasije das lateinische Wort gleicher Bedeutung wählte.",
+      "Kandor ist ein Buch über die Suche nach Weisheit. Der junge Kandor, Sohn armer Eltern, verlässt eines Morgens seine Heimat in Richtung Ägypten, wo alle Wissenschaften blühen. Seine Absicht unterbricht das Erscheinen eines geheimnisvollen Greises, der ihn in einen Garten führt und tagelang in die „ägyptischen Geheimnisse“, das heißt die Geheimnisse der Weisheit, einweiht. Die philosophischen Lehren ähneln Kants Moralphilosophie, doch Kants Name wird nirgends erwähnt, weil seine Werke damals in Österreich verboten waren.",
+      "Einen besonderen Platz in der Geschichte der serbischen Literatur nimmt der Roman Aristid und Natalija ein, der als der erste Roman der neueren serbischen Literatur gilt. Er erschien 1802 in Ofen und führt uns in eine Welt der Empfindungen: Freundschaft, elterliche Liebe, Liebe zum Landleben und zur Arbeit, Liebe zur Natur.",
+      "Hervorzuheben ist auch das Werk „Der serbische Sekretär“, das lehren sollte, wie man Briefe, Schuldscheine, Testamente und Verträge schreibt. Das überrascht nicht, wenn man weiß, dass er die letzten Jahre seines Lebens in Sankt Petersburg als kaiserlicher Staatsrat verbrachte und vom Zaren Alexander I. den Orden des Heiligen Wladimir erhielt.",
+    ],
+    russiaEyebrow: "RUSSLAND UND POLITISCHES LEBEN",
+    russiaTitle: "Eine Verbindung zwischen den Serben und den russischen Behörden",
+    russia: [
+      "Vom russischen Zaren erhielt er 1815 Ländereien in Bessarabien (dem heutigen Moldau). Er lebte mit einer Russin und sie hatten keine Nachkommen.",
+      "In Bessarabien wandte er sich dem politischen Leben zu und unterhielt Verbindungen sowohl zu den russischen Zentralbehörden als auch zu Karađorđe, den er außerordentlich schätzte. Nach dem Scheitern des Ersten Serbischen Aufstands hielt sich Karađorđe in Bessarabien auf; aus den erhaltenen Angaben lässt sich schließen, dass Stojković mit ihm in Kontakt stand. In Chișinău traf er auch Puschkin.",
+      "Er war stets eine Verbindung zwischen den Serben und den russischen Behörden und stand auch mit dem montenegrinischen Metropoliten Petar I. Petrović Njegoš in Kontakt. In einem Brief bot er sich als Freund seines Volkes an, Vermittler zwischen Njegoš und dem russischen Zaren zu sein.",
+      "Aus den Briefen an Metropolit Stratimirović geht hervor, dass er sehnlich wünschte, eine Geschichte des serbischen Volkes zu schreiben – politisch, kulturell und wirtschaftlich –, diesen Plan jedoch nicht verwirklichte.",
+      "Er war Mitglied mehrerer ausländischer wissenschaftlicher Gesellschaften. Durch sein Verdienst wurde die Gelehrte Gesellschaft in Charkiw gegründet, und 1828 wurde er Mitglied der Russischen Akademie, die sich mit Fragen der russischen Sprache und Literatur befasste. Gegen Ende seines Lebens arbeitete er auch als Übersetzer. Er beherrschte Russisch, Deutsch, Ungarisch, Französisch, Latein und nahezu alle slawischen Sprachen.",
+      "Die Stadtbibliothek in Ruma schreibt jedes Jahr einen Wettbewerb für den „Preis für den ersten unveröffentlichten Roman in serbischer Sprache“ aus. Seit 2011 trägt die Einrichtung auch den Namen dieses bedeutenden Sohnes Rumas.",
+    ],
+    prize:
+      "Die Stadtbibliothek in Ruma schreibt jedes Jahr einen Wettbewerb für den „Preis für den ersten unveröffentlichten Roman in serbischer Sprache“ aus. Seit 2011 trägt die Einrichtung auch den Namen dieses bedeutenden Sohnes Rumas.",
+    final:
+      "Atanasije Stojković starb 1832. Der Wissenschaftler, Aufklärer und Schriftsteller aus Ruma blieb eine Verbindung zwischen serbischer Kultur und europäischer Wissenschaft, und seinen Namen trägt heute die Stadtbibliothek in seiner Heimatstadt.",
+    altPortrait: standingName,
+    altPhysics: "Physik von Atanasije Stojković",
+    altBooks: "Bücher von Atanasije Stojković",
+    altAristid: "Aristid und Natalija",
+    altKandor: "Kandor",
+    altNewTestament: "Neues Testament – Übersetzung von Atanasije Stojković",
+    altAward: "Atanasije-Stojković-Preis für den ersten unveröffentlichten Roman",
+  },
 };
 
 export const stojkovicLanguages = [
   { id: "sr", label: "SR" },
   { id: "en", label: "EN" },
   { id: "es", label: "ES" },
+  { id: "de", label: "DE" },
 ];

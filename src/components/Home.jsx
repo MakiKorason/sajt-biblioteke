@@ -45,10 +45,6 @@ import turisticka from '../images/turisticka.webp';
 import digitalnaLogo from '../images/digitalnaLogo.png';
 import zavicaj from '../images/zavicaj.jpg'
 import tumor from '../images/tumor.jpg';
-// import saradnja from '../images/saradnja.jpg';
-// import saradnja1 from '../images/saradnja1.webp';
-// import saradnja2 from '../images/saradnja2.webp';
-// import saradnja3 from '../images/saradnja3.webp';
 import cergarka from '../images/cergarka.jpg'
 import beke from '../images/beke.webp';
 import Frigo from '../images/Frigo.webp';
@@ -60,8 +56,6 @@ import karoselSlika from '../images/karoselSlika.webp';
 import digitalna from '../images/digitalna.webp';
 import pokrajina from '../images/pokrajina.webp';
 import biblioteka from '../images/biblioteka.webp';
-import zaduzbinari1 from '../images/zaduzbinari1.jpg';
-import zaduzbinari2 from '../images/zaduzbinari2.jpg';
 import Popovo from '../images/Popovo.jpg'
 import 'react-calendar/dist/Calendar.css';
 
@@ -652,74 +646,6 @@ const Home = () => {
         </div>
 
       </section>
-
-
-      {/* =====================================================
-          ZADUŽBINARI
-      ====================================================== */}
-
-      <section className="zaduzbinari-band">
-
-        <Container>
-
-          <div className="zaduzbinari-card">
-
-            <div className="zaduzbinari-copy">
-
-              <span className="section-kicker">
-                ПРОМОЦИЈА КЊИГЕ
-              </span>
-
-              <h2>
-                Уздарје пчелињем јату:
-                задужбинари Матице српске
-              </h2>
-
-              <p>
-                Промоција књиге „Уздарје пчелињем јату:
-                задужбинари Матице српске“ ауторке Јелене Веселинов, први је програм
-                у циклусу предавања и промоција књига који
-                се реализује у оквиру сарадње Матице српске
-                и Градске библиотеке „Атанасије Стојковић“
-                у Руми.
-              </p>
-
-            </div>
-
-            <div className="zaduzbinari-grid">
-
-              <img
-                src={zaduzbinari1}
-                alt="Књига Уздарије пчелињем јату Јелене Веселинов"
-                loading="lazy"
-                onClick={() =>
-                  handleImageClick(
-                    zaduzbinari1,
-                    'Уздарије пчелињем јату'
-                  )
-                }
-              />
-
-              <img
-                src={zaduzbinari2}
-                alt="Промоција књиге Уздарије пчелињем јату"
-                loading="lazy"
-                onClick={() =>
-                  handleImageClick(
-                    zaduzbinari2,
-                    'Промоција књиге Уздарије пчелињем јату'
-                  )
-                }
-              />
-
-            </div>
-
-          </div>
-
-        </Container>
-
-      </section>
-
 
 
       {/* =====================================================
@@ -1441,87 +1367,6 @@ const Home = () => {
         </Container>
 
       </section>
-
-
-      {/* =====================================================
-          MATICA
-      ====================================================== */}
-{/* 
-      <section className="home-section matica-section">
-
-        <Container>
-
-          <Row className="align-items-center g-4">
-
-            <Col lg={6}>
-
-              <div className="matica-gallery">
-
-                <img
-                  src={saradnja1}
-                  alt="Сарадња са Матицом српском"
-                  loading="lazy"
-                />
-
-                <div>
-
-                  <img
-                    src={saradnja3}
-                    alt="Сарадња са Матицом српском"
-                    loading="lazy"
-                  />
-
-                  <img
-                    src={saradnja2}
-                    alt="Сарадња са Матицом српском"
-                    loading="lazy"
-                  />
-
-                </div>
-
-              </div>
-
-            </Col>
-
-
-            <Col lg={6}>
-
-              <div className="matica-content">
-
-                <span className="section-kicker">
-                  САРАДЊА
-                </span>
-
-                <h2>
-                  Матица српска
-                </h2>
-
-                <p>
-                  Година 2025. завршена је на најлепши
-                  могући начин, а сам крај године
-                  обележио је најсјајнији тренутак наше
-                  сарадње са Матицом српском, која нам
-                  је доделила захвалницу за сарадњу,
-                  помоћ и подршку током протекле године.
-                </p>
-
-                <p>
-                  Награда, коју је у име библиотеке
-                  примио директор Дамир Васиљевић
-                  Тоскић, још једном потврђује значајну
-                  улогу наше библиотеке у културном и
-                  просветном животу заједнице.
-                </p>
-
-              </div>
-
-            </Col>
-
-          </Row>
-
-        </Container>
-
-      </section> */}
 
 
       {/* =====================================================
