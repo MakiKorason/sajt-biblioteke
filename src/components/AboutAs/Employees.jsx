@@ -148,7 +148,7 @@ const Employees = () => {
 
             <h2>
               Библиотека су пре свега
-              <em> људи.</em>
+              <em> људи</em>
             </h2>
 
           </div>
@@ -455,15 +455,6 @@ const Employees = () => {
                     </strong>
                   </li>
 
-                  <li>
-                    <span className="employee-role">
-                      Библиотекар
-                    </span>
-
-                    <strong>
-                      Алекса Кондић
-                    </strong>
-                  </li>
 
                 </ul>
 
