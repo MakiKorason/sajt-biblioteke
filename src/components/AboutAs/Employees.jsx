@@ -441,7 +441,7 @@ const Employees = () => {
                     </span>
 
                     <strong>
-                      Александра Мандић
+                      Александра Мандић Гаврић
                     </strong>
                   </li>
 
