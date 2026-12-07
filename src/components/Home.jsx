@@ -57,6 +57,7 @@ import digitalna from '../images/digitalna.webp';
 import pokrajina from '../images/pokrajina.webp';
 import biblioteka from '../images/biblioteka.webp';
 import Popovo from '../images/Popovo.jpg'
+import nomadsko from '../images/nomadsko.jpg'
 import 'react-calendar/dist/Calendar.css';
 
 const Calendar = React.lazy(() => import('react-calendar'));
@@ -129,6 +130,12 @@ const Home = () => {
         image:osmi,
         title: 'Осми',
         date: '8. новембар 2026.',
+        category: 'Промоција књиге'
+      },
+      '2026-12-11': {
+        image:nomadsko,
+        title: 'Номадско сточарство',
+        date: '11. новембар 2026.',
         category: 'Промоција књиге'
       },
   //  '2026-11-19': {
@@ -762,7 +769,7 @@ const Home = () => {
 
                    <div className="upcoming-date">
                           <strong>
-             4. и 8. децембар
+              8. и 11. децембар
                     </strong>
 
 
@@ -814,8 +821,8 @@ const Home = () => {
       className="compact-event-image"
       onClick={() =>
         handleImageClick(
-          Popovo,
-          'Попово'
+          nomadsko,
+          'Номадско сточарство'
         )
       }
       role="button"
@@ -824,15 +831,15 @@ const Home = () => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           handleImageClick(
-            Popovo,
-            'Попово'
+            nomadsko,
+            'Номадско сточарство'
           );
         }
       }}
     >
       <img
-        src={Popovo}
-        alt="Попово — 4. децембар"
+        src={nomadsko}
+        alt="Номадско сточарство"
         loading="lazy"
       />
 
@@ -892,9 +899,25 @@ const Home = () => {
 
 
                   <div className="previous-events-list-compact">
-               
-               
-            
+                  <button
+                      type="button"
+                      className="previous-event-item"
+                      onClick={() =>
+                        handleEventOpen(
+                          events['2026-12-04']
+                        )
+                      }
+                    >
+
+                      <span className="previous-event-date">
+                 4.12.
+                      </span>
+                          
+                      <span className="previous-event-name">
+                    Попово: Долина суза
+                      </span>
+
+                    </button>
 
                      <button
                       type="button"
