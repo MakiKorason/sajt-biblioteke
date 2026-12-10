@@ -769,7 +769,7 @@ const Home = () => {
 
                    <div className="upcoming-date">
                           <strong>
-              8. и 11. децембар
+             11. децембар
                     </strong>
 
 
