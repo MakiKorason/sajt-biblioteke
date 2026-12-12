@@ -843,6 +843,61 @@ const Recommendations =()=>{
         </Row>
 
             )}
+            
+             {activeKeyNaucno === 'novembar' && (
+            <Row>
+          <Col xs={12} md={4} lg={4} className="text-center mt-2 mt-md-0">
+       
+              <img
+                src="https://delfi.rs/_img/artikli/Knjiga/236383/vv/1757422063-image-3.png"
+                alt="Модести Блејз"
+                loading="lazy"
+                width="380"
+                height="570"
+                itemProp="image"
+                referrerPolicy="no-referrer"
+                style={{
+                  width: '100%',
+                  maxWidth: 'min(100%, 420px)',
+                  height: 'auto',
+                  display: 'block',
+                  margin: '0 auto',
+                  marginTop: '1rem'
+                }}
+              />
+          
+          
+          </Col>
+          <Col xs={12} md={8} lg={8}>
+            <p className='container-text'>
+              <strong>Аутор:</strong> Питер О'Донел<br/>
+              <strong>Наслов:</strong> „Модести Блејз“<br/><br/>
+             Модести Блејз, легендарна јунакиња коју је створио британски сценариста Питер О’Донел, већ деценијама осваја љубитеље стрипа широм света. Паметна, храбра, вешта и неустрашива, Модести је јунакиња која се не ослања само на снагу, већ и на интелигенцију и довитљивост. У друштву верног сарадника Вилија Гарвина упушта се у узбудљиве авантуре испуњене опасностима, интригама и неочекиваним обртима. Ово издање доноси сценарио Питера О’Донела и препознатљив, динамичан цртеж Енрикеа Ромера. За све љубитеље класичног авантуристичког стрипа, али и оне који тек желе да упознају једну од његових најпознатијих јунакиња – Модести Блејз је право откриће!
+              📖 Препоручује Градска библиотека „Атанасије Стојковић“ Рума.
+            </p>
+            <Button
+              variant="secondary"
+              href="https://plus.cobiss.net/cobiss/sr/sr/search/cobib?lib=gbru&q=%D0%9F%D0%B8%D1%82%D0%B5%D1%80+%D0%9E%27%D0%94%D0%BE%D0%BD%D0%B5%D0%BB"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Остала дела Владете Јеротића у фонду библиотеке"
+              style={{ marginTop: '0.5rem' }}
+            >
+              Остала дела овог аутора која поседује наша библиотека
+            </Button>
+              <div
+              style={{
+                width: '100%',
+                maxWidth: '800px',
+                margin: '1.5rem auto',
+              }}
+            >
+          
+            </div>
+          </Col>
+        </Row>
+
+            )}
  
           {activeKeyNaucno === 'jun' && (
             <Row>
