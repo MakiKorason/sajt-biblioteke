@@ -17,6 +17,7 @@ import uskrsnjeRadionice1 from '../../images/uskrsnjeRadionice 1.jpg'
 import uskrsnjeRadionice2 from '../../images/uskrsnjeRadionice 2.jpg'
 import literarniKonkurs from '../../images/literarniKonkurs.jpg'
 import dodelaKartica from '../../images/dodelaKartica.jpg'
+import konkurs12 from '../../images/konkurs12.jpg'
 import './Kid.css';
 import opstinskaSmotra from '../../images/opstinskaSmotra.jpg'
 
@@ -1220,7 +1221,7 @@ const Kid = () => {
 
   <Row className="g-0 align-items-stretch">
 
-    <Col lg={7}>
+    <Col lg={12}>
 
       <div className="kid-card-content">
 
@@ -1264,7 +1265,20 @@ const Kid = () => {
 Треће место: Ивана Керекеш, VII2, Основна школа „Доситеј Обрадовић“ Путинци
     
         </p>
+            <Col lg={12} >
 
+      <div >
+
+        <AnimatedImage
+
+          src={konkurs12}
+          alt="Дечија недеља – бесплатан упис предшколаца и активности у библиотеци"
+        />
+
+      </div>
+
+    </Col>
+<br/>
         <p>
       На ликовни конкурс пристигао је 221 рад ученика од првог до четвртог разреда из 5 основних
 школа са територије румске општине. Због великог броја радова одлучили смо да поделимо
@@ -1303,18 +1317,7 @@ const Kid = () => {
 
     </Col>
 
-    <Col lg={5}>
 
-      <div className="kid-card-image">
-
-        <AnimatedImage
-          src={dodelaKartica}
-          alt="Дечија недеља – бесплатан упис предшколаца и активности у библиотеци"
-        />
-
-      </div>
-
-    </Col>
 
   </Row>
 
