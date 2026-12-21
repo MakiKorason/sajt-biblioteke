@@ -58,6 +58,7 @@ import pokrajina from '../images/pokrajina.webp';
 import biblioteka from '../images/biblioteka.webp';
 import Popovo from '../images/Popovo.jpg'
 import nomadsko from '../images/nomadsko.jpg'
+import kolonija from '../images/kolonija.jpg'
 import 'react-calendar/dist/Calendar.css';
 
 const Calendar = React.lazy(() => import('react-calendar'));
@@ -120,6 +121,7 @@ const Home = () => {
         date: '2. новембар 2026.',
         category: 'Промоција књиге'
       },
+   
           '2026-12-04': {
         image:Popovo,
         title: 'Попово',
@@ -136,6 +138,12 @@ const Home = () => {
         image:nomadsko,
         title: 'Номадско сточарство',
         date: '11. новембар 2026.',
+        category: 'Промоција књиге'
+      },
+      '2026-12-22': {
+        image:kolonija,
+        title: 'Колонија',
+        date: '22. децембар 2026.',
         category: 'Промоција књиге'
       },
   //  '2026-11-19': {
@@ -275,10 +283,11 @@ const Home = () => {
       {
         image: biblioteka,
         alt: 'Зграда Градске библиотеке у Руми',
-        title: 'ЗГРАДА ГРАДСКЕ БИБЛИОТЕКЕ',
-        text:
-         ' Као споменик културе, зграда Градске библиотеке представља драгоцено сведочанство прошлости, док јој библиотечка делатност даје нови живот и чини је важним културним средиштем локалне заједнице.',
-       
+        // title: 'ЗГРАДА ГРАДСКЕ БИБЛИОТЕКЕ',
+        title: 'Важно обавештење',
+        // text:
+        //  ' Као споменик културе, зграда Градске библиотеке представља драгоцено сведочанство прошлости, док јој библиотечка делатност даје нови живот и чини је важним културним средиштем локалне заједнице.',
+       text: 'Поштовани корисници, обавештавамо вас да ће Градска библиотека „Атанасије Стојковић“ у среду, 23. децембра 2026. године, радити до 16.30 часова, због одржавања хуманитарног концерта за Барич, који почиње у 17 часова. Хвала вам на разумевању и подршци!',
           button: null
       },
 
@@ -769,7 +778,7 @@ const Home = () => {
 
                    <div className="upcoming-date">
                           <strong>
-             11. децембар
+             22. децембар
                     </strong>
 
 
@@ -817,7 +826,38 @@ const Home = () => {
         <FaSearchPlus />
       </div>
     </div> */}
-     <div
+ 
+    <div
+      className="compact-event-image"
+      onClick={() =>
+        handleImageClick(
+          kolonija,
+          'Колонија'
+        )
+      }
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleImageClick(
+            kolonija,
+            'Колонија'
+          );
+        }
+      }}
+    >
+      <img
+        src={kolonija}
+        alt="Колонија — 22. децембар"
+        loading="lazy"
+      />
+
+      <div className="image-zoom">
+        <FaSearchPlus />
+      </div>
+    </div>
+    <div
       className="compact-event-image"
       onClick={() =>
         handleImageClick(
@@ -846,38 +886,7 @@ const Home = () => {
       <div className="image-zoom">
         <FaSearchPlus />
       </div>
-    </div>
-    <div
-      className="compact-event-image"
-      onClick={() =>
-        handleImageClick(
-          osmi,
-          'Осми'
-        )
-      }
-      role="button"
-      tabIndex={0}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          handleImageClick(
-            osmi,
-            'Осми'
-          );
-        }
-      }}
-    >
-      <img
-        src={osmi}
-        alt="Осми — 8. децембар"
-        loading="lazy"
-      />
-
-      <div className="image-zoom">
-        <FaSearchPlus />
-      </div>
-    </div>
-    
+    </div> 
   </div>
   
   
@@ -899,6 +908,25 @@ const Home = () => {
 
 
                   <div className="previous-events-list-compact">
+                          <button
+                      type="button"
+                      className="previous-event-item"
+                      onClick={() =>
+                        handleEventOpen(
+                          events['2026-12-08']
+                        )
+                      }
+                    >
+
+                      <span className="previous-event-date">
+                 8.12.
+                      </span>
+                          
+                      <span className="previous-event-name">
+               Добровољци војске Краљевине Србије колонизовани у Срему
+                      </span>
+
+                    </button>
                   <button
                       type="button"
                       className="previous-event-item"
