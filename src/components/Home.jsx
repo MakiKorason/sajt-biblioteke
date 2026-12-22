@@ -43,7 +43,6 @@ import muzej from '../images/muzej.webp';
 import kc from '../images/kc.webp';
 import turisticka from '../images/turisticka.webp';
 import digitalnaLogo from '../images/digitalnaLogo.png';
-import zavicaj from '../images/zavicaj.jpg'
 import tumor from '../images/tumor.jpg';
 import cergarka from '../images/cergarka.jpg'
 import beke from '../images/beke.webp';
@@ -91,12 +90,7 @@ const Home = () => {
     () => ({
 
 
-          '2026-10-28': {
-        image: zavicaj,
-        title: 'Неугасива љубав завичаја',
-        date: '28. октобар 2026.',
-        category: 'Промоција књиге'
-      },
+  
          '2026-10-30': {
         image: tumor,
         title: 'Друга страна огледала',
@@ -142,9 +136,9 @@ const Home = () => {
       },
       '2026-12-22': {
         image:kolonija,
-        title: 'Колонија',
+        title: '9. Румска књижевна колонија',
         date: '22. децембар 2026.',
-        category: 'Промоција књиге'
+        category: 'Књижевна колонија'
       },
   //  '2026-11-19': {
   //       image: petao,
@@ -832,7 +826,7 @@ const Home = () => {
       onClick={() =>
         handleImageClick(
           kolonija,
-          'Колонија'
+          '9. Румска књижевна колонија'
         )
       }
       role="button"
@@ -842,14 +836,14 @@ const Home = () => {
           e.preventDefault();
           handleImageClick(
             kolonija,
-            'Колонија'
+            '9. Румска књижевна колонија'
           );
         }
       }}
     >
       <img
         src={kolonija}
-        alt="Колонија — 22. децембар"
+        alt="9. Румска књижевна колонија — 22. децембар"
         loading="lazy"
       />
 

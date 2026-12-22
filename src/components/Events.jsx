@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Container, Row, Col, Card, Button, Modal } from 'react-bootstrap';
 import ImageModal from './ImageModal';
 import { BsCalendar2Heart } from 'react-icons/bs';
-
+import kolonija1 from '../images/kolonija1.jpg';
 
 import daniSlovensk from '../images/daniSlovensk.webp';
 import Atanasije from '../images/Atanasije.webp';
@@ -1040,7 +1040,7 @@ const Events = () => {
                 читалачких навика, као и интензивирање сарадње међу
                 књижевним ствараоцима.
 
-                <br />
+                <br /><br/>
 
               </p>
 
@@ -1050,7 +1050,7 @@ const Events = () => {
             <Row>
 
               <Col
-                md={6}
+                md={4}
                 className="text-center"
               >
 
@@ -1058,9 +1058,9 @@ const Events = () => {
                   className="container-image"
                   src={knjizevnaKolonija2}
                   alt="Румска књижевна колонија"
-                  style={{ width: '80%' }}
+                  style={{ width: '90%'}}
                 />
-
+               <br/>
                 <p>
                   7. Румска књижевна колонија
                 </p>
@@ -1069,7 +1069,7 @@ const Events = () => {
 
 
               <Col
-                md={6}
+                md={4}
                 className="text-center"
               >
 
@@ -1082,6 +1082,24 @@ const Events = () => {
 
                 <p>
                   8. Румска књижевна колонија
+                </p>
+
+              </Col>
+              
+              <Col
+                md={4}
+                className="text-center"
+              >
+
+                <AnimatedImage
+                  className="container-image"
+                  src={kolonija1}
+                  alt="Румска књижевна колонија"
+                  style={{ width: '100%'}}
+                />
+
+                <p>
+                  9. Румска књижевна колонија
                 </p>
 
               </Col>
