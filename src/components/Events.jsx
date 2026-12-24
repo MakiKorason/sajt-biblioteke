@@ -3,7 +3,8 @@ import { Container, Row, Col, Card, Button, Modal } from 'react-bootstrap';
 import ImageModal from './ImageModal';
 import { BsCalendar2Heart } from 'react-icons/bs';
 import kolonija1 from '../images/kolonija1.jpg';
-
+import sestaKolonija from '../images/sestaKolonija.jpg'
+import petaKolonija from '../images/petaKolonija.jpg'
 import daniSlovensk from '../images/daniSlovensk.webp';
 import Atanasije from '../images/Atanasije.webp';
 import knjizevnaKolonija from '../images/knjizevnaKolonija.webp';
@@ -1045,7 +1046,75 @@ const Events = () => {
               </p>
 
             </Col>
+            
+            <Row>
 
+              <Col
+                md={4}
+                className="text-center"
+              >
+
+                <AnimatedImage
+                  className="container-image"
+                  src={petaKolonija}
+                  alt="Румска књижевна колонија"
+                  style={{ width: '90%'}}
+                />
+               <br/>
+                <p>
+                  5. Румска књижевна колонија
+                </p>
+                <Button   className="btn btn-secondary event-button"
+  onClick={() => window.open('https://www.instagram.com/p/DD7A-51sOlI/', '_blank', 'noopener,noreferrer')}
+  aria-label="Отворите детаљније информације">Детаљније</Button>
+
+              </Col>
+
+{/* 
+              <Col
+                md={4}
+                className="text-center"
+              >
+
+                <AnimatedImage
+                  className="container-image"
+                  src={petaKolonija}
+                  alt="Румска књижевна колонија"
+                  style={{ width: '130%' }}
+                />
+
+                <p>
+                  5. Румска књижевна колонија
+                </p>
+                      <Button   className="btn btn-secondary event-button"
+  onClick={() => window.open('https://www.instagram.com/p/Ckp41ATKw7P/', '_blank', 'noopener,noreferrer')}
+  aria-label="Отворите детаљније информације">Детаљније</Button>
+              </Col>
+               */}
+              <Col
+                md={4}
+                className="text-center"
+              >
+
+                <AnimatedImage
+                  className="container-image"
+                  src={sestaKolonija}
+                  alt="Румска књижевна колонија"
+                  style={{ width: '100%'}}
+                />
+
+                <p>
+                  6. Румска књижевна колонија
+                </p>
+                <Button   className="btn btn-secondary event-button"
+  onClick={() => window.open('https://www.instagram.com/p/C1XWLdxMi_A/', '_blank', 'noopener,noreferrer')}
+  aria-label="Отворите детаљније информације">Детаљније</Button>
+
+              </Col>
+
+            </Row>
+
+            <br/><hr/>
 
             <Row>
 
@@ -1064,6 +1133,9 @@ const Events = () => {
                 <p>
                   7. Румска књижевна колонија
                 </p>
+                <Button   className="btn btn-secondary event-button"
+  onClick={() => window.open('https://www.instagram.com/p/DD7A-51sOlI/', '_blank', 'noopener,noreferrer')}
+  aria-label="Отворите детаљније информације">Детаљније</Button>
 
               </Col>
 
@@ -1083,7 +1155,9 @@ const Events = () => {
                 <p>
                   8. Румска књижевна колонија
                 </p>
-
+                      <Button   className="btn btn-secondary event-button"
+  onClick={() => window.open('https://www.instagram.com/p/DSFV03MDK9e/', '_blank', 'noopener,noreferrer')}
+  aria-label="Отворите детаљније информације">Детаљније</Button>
               </Col>
               
               <Col
@@ -1101,6 +1175,9 @@ const Events = () => {
                 <p>
                   9. Румска књижевна колонија
                 </p>
+                <Button   className="btn btn-secondary event-button"
+  onClick={() => window.open('https://www.instagram.com/p/DhQE-eYogbq/', '_blank', 'noopener,noreferrer')}
+  aria-label="Отворите детаљније информације">Детаљније</Button>
 
               </Col>
 
