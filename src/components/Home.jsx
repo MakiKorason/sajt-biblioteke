@@ -43,7 +43,7 @@ import muzej from '../images/muzej.webp';
 import kc from '../images/kc.webp';
 import turisticka from '../images/turisticka.webp';
 import digitalnaLogo from '../images/digitalnaLogo.png';
-import tumor from '../images/tumor.jpg';
+
 import cergarka from '../images/cergarka.jpg'
 import beke from '../images/beke.webp';
 import Frigo from '../images/Frigo.webp';
@@ -59,7 +59,7 @@ import Popovo from '../images/Popovo.jpg'
 import nomadsko from '../images/nomadsko.jpg'
 import kolonija from '../images/kolonija.jpg'
 import 'react-calendar/dist/Calendar.css';
-
+import vestackaInteligencija from '../images/vestackaInteligencija.jpg'
 const Calendar = React.lazy(() => import('react-calendar'));
 
 const Home = () => {
@@ -89,14 +89,14 @@ const Home = () => {
   const events = useMemo(
     () => ({
 
-
-  
-         '2026-10-30': {
-        image: tumor,
-        title: 'Друга страна огледала',
-        date: '30. октобар 2026.',
+     '2026-12-28': {
+        image: vestackaInteligencija,
+        title: 'Вештачка интелигенција',
+        date: '28. децембар 2026.',
         category: 'Промоција књиге'
       },
+  
+   
            '2026-11-06': {
         image: maticaPetak,
         title: 'Хајдуци-предавање',
@@ -772,7 +772,7 @@ const Home = () => {
 
                    <div className="upcoming-date">
                           <strong>
-             22. децембар
+             28. децембар
                     </strong>
 
 
@@ -820,7 +820,36 @@ const Home = () => {
         <FaSearchPlus />
       </div>
     </div> */}
- 
+     <div
+      className="compact-event-image"
+      onClick={() =>
+        handleImageClick(
+          vestackaInteligencija,
+          'Вештачка интелигенција'
+        )
+      }
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleImageClick(
+            vestackaInteligencija,
+            'Вештачка интелигенција'
+          );
+        }
+      }}
+    >
+      <img
+        src={vestackaInteligencija}
+        alt="Вештачка интелигенција — 28. децембар"
+        loading="lazy"
+      />
+
+      <div className="image-zoom">
+        <FaSearchPlus />
+      </div>
+    </div>
     <div
       className="compact-event-image"
       onClick={() =>
@@ -851,36 +880,7 @@ const Home = () => {
         <FaSearchPlus />
       </div>
     </div>
-    <div
-      className="compact-event-image"
-      onClick={() =>
-        handleImageClick(
-          nomadsko,
-          'Номадско сточарство'
-        )
-      }
-      role="button"
-      tabIndex={0}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          handleImageClick(
-            nomadsko,
-            'Номадско сточарство'
-          );
-        }
-      }}
-    >
-      <img
-        src={nomadsko}
-        alt="Номадско сточарство"
-        loading="lazy"
-      />
 
-      <div className="image-zoom">
-        <FaSearchPlus />
-      </div>
-    </div> 
   </div>
   
   
@@ -902,6 +902,25 @@ const Home = () => {
 
 
                   <div className="previous-events-list-compact">
+                      <button
+                      type="button"
+                      className="previous-event-item"
+                      onClick={() =>
+                        handleEventOpen(
+                          events['2026-12-11']
+                        )
+                      }
+                    >
+
+                      <span className="previous-event-date">
+                 11.12.
+                      </span>
+                          
+                      <span className="previous-event-name">
+              Номадско сточарство и сеобе на Балкану
+                      </span>
+
+                    </button>
                           <button
                       type="button"
                       className="previous-event-item"
@@ -1002,26 +1021,6 @@ const Home = () => {
 
 
 
-                      <button
-                      type="button"
-                      className="previous-event-item"
-                      onClick={() =>
-                        handleEventOpen(
-                          events['2026-10-30']
-                        )
-                      }
-                    >
-
-                      <span className="previous-event-date">
-                        30.10.
-                      </span>
-                          
-                      <span className="previous-event-name">
-                   Друга страна огледала
-                      </span>
-
-                    </button>
-                    
 
  
                   </div>
