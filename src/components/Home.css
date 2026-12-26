@@ -1587,6 +1587,105 @@
   }
 }
 
+.events-section {
+  padding: 65px 0;
+  background: #f3f2ee;
+}
+
+.dobrotvori-card {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 45px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(48, 37, 27, 0.07);
+  overflow: hidden;
+}
+
+.dobrotvori-content {
+  padding: 10px 0;
+}
+
+.dobrotvori-label {
+  display: inline-block;
+  color: #9b7941;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.dobrotvori-content h3 {
+  color: #3f2c11;
+  font-size: 30px;
+  line-height: 1.35;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.dobrotvori-line {
+  width: 65px;
+  height: 3px;
+  background: #d9b978;
+  margin-bottom: 24px;
+}
+
+.dobrotvori-content p {
+  color: #5d554b;
+  font-size: 15px;
+  line-height: 1.85;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+.dobrotvori-image {
+  height: 100%;
+  min-height: 390px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.dobrotvori-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.dobrotvori-image:hover img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+  .events-section {
+    padding: 35px 0;
+  }
+
+  .dobrotvori-card {
+    grid-template-columns: 1fr;
+    padding: 22px;
+    gap: 20px;
+  }
+
+  .dobrotvori-content h3 {
+    font-size: 23px;
+  }
+
+  .dobrotvori-content p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .dobrotvori-image,
+  .dobrotvori-image img {
+    min-height: 250px;
+  }
+}
+
 /* =========================================================
    SMALL MOBILE
 ========================================================= */
