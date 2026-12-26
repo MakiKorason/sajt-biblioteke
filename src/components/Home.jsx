@@ -43,7 +43,7 @@ import muzej from '../images/muzej.webp';
 import kc from '../images/kc.webp';
 import turisticka from '../images/turisticka.webp';
 import digitalnaLogo from '../images/digitalnaLogo.png';
-
+import dobrotvori from '../images/dobrotvori.jpg'
 import cergarka from '../images/cergarka.jpg'
 import beke from '../images/beke.webp';
 import Frigo from '../images/Frigo.webp';
@@ -59,6 +59,7 @@ import Popovo from '../images/Popovo.jpg'
 import nomadsko from '../images/nomadsko.jpg'
 import kolonija from '../images/kolonija.jpg'
 import 'react-calendar/dist/Calendar.css';
+
 import vestackaInteligencija from '../images/vestackaInteligencija.jpg'
 const Calendar = React.lazy(() => import('react-calendar'));
 
@@ -655,6 +656,21 @@ const Home = () => {
 
         </div>
 
+      </section>
+      
+      <section className="home-section events-section">
+      <Container >   <div className="section-heading">
+<h3 >Матица српска обележила Дан добротвора у години великог јубилеја</h3></div>
+      <p>
+Матица српска је 25. децембра традиционално обележила Дан добротвора, у години у којој прославља два века постојања. Свечаност је била посвећена очувању традиције задужбинарства и захвалности појединцима и установама који доприносе развоју српске културе, науке и издаваштва.
+Свечаности је присуствовала и Градска библиотека „Атанасије Стојковић“ из Руме, а директору Дамиру Васиљевићу Тоскићу уручена је захвалница за сарадњу, помоћ и подршку Матици српској.
+Ово признање представља потврду значаја међуинституционалне сарадње и заједничког залагања за очување и неговање културног наслеђа. </p>
+
+<img src={dobrotvori} alt="Дан добротвора" />
+
+
+
+      </Container>
       </section>
 
 
