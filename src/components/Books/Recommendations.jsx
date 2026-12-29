@@ -19,15 +19,16 @@ const RECOMMENDATION_ARCHIVE_MONTHS = [
    ['avgust', 'Август'],
    ['septembar', 'Септембар'],
      ['oktobar', 'Октобар'],
-       ['novembar', 'Новембар']
+       ['novembar', 'Новембар'],
+        ['decembar', 'Децембар']
    
 ];
 
 const Recommendations =()=>{
 
-  const [activeKey, setActiveKey] = useState('novembar');
-  const [activeKeyDeca, setActiveKeyDeca] = useState('novembar');
-  const [activeKeyNaucno, setActiveKeyNaucno] = useState('novembar');
+  const [activeKey, setActiveKey] = useState('decembar');
+  const [activeKeyDeca, setActiveKeyDeca] = useState('decembar');
+  const [activeKeyNaucno, setActiveKeyNaucno] = useState('decembar');
 
 
 
@@ -214,7 +215,16 @@ const Recommendations =()=>{
            <hr/>
               📖 Препоручује Градска библиотека „Атанасије Стојковић“ Рума.
             </p> 
-            </Col>
+                 <Button
+                        variant="secondary"
+                        href="https://plus.cobiss.net/cobiss/sr/sr/search/cobib?lib=gbru&q=%D0%B1%D0%B0%D1%83%D0%BC+%D0%BB%D0%B0%D1%98%D0%BC%D0%B0%D0%BD+%D1%84%D1%80%D0%B5%D0%BD%D0%BA"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{marginTop: '0.5rem'}}
+                      >
+                        Остала дела овог аутора којe поседује наша библиотека
+                      </Button> </Col>
+        
             
             </Row>
 
@@ -377,6 +387,45 @@ const Recommendations =()=>{
               <br/><br/>
           Посебну вредност овом издању дају раскошне илустрације у боји, које дочаравају необичан свет митских бића и јунака, као и приказ грчких богова и богиња. Узбудљиве приче и прелепо опремљена књига чине ово издање одличним избором за децу која воле авантуре, тајне и фантастичне светове, али и за све оне који тек откривају чаролију грчке митологије.
               <br/><br/>
+           
+              📖 Препоручује Градска библиотека „Атанасије Стојковић“ Рума.
+            </p></Col>
+
+        </Row>
+            )}
+             {activeKeyDeca === 'decembar' && (
+             <Row>
+        <Col xs={12} md={4} lg={4} className="text-center mt-2 mt-md-0">
+    
+              <img
+                src="https://www.knjizare-vulkan.rs/files/thumbs/files/images/slike_proizvoda/thumbs_1200/359722_1200_1200px.jpg.webp"
+                alt="Деда Мразов нови посао"
+                loading="lazy"
+                width="380"
+                height="570"
+                itemProp="image"
+                referrerPolicy="no-referrer"
+                style={{
+                  width: '100%',
+                  maxWidth: 'min(100%, 420px)',
+                  height: 'auto',
+                  display: 'block',
+                  margin: '0 auto',
+                  marginTop: '1rem'
+                }}
+                
+              />
+       
+          
+          </Col>
+          <Col xs={12} md={8} lg={8}>
+            <p className='container-text'>
+                          <strong>Аутор:</strong>  Микеле Д'Ињацио<br/>
+              <strong>Наслов:</strong> „Деда Мразов нови посао“<br/><br/>
+          Шта се дешава када Деда Мраз остане без посла? <br/>Суочен са неочекиваним изазовом, он креће у потрагу за новим занимањем, али убрзо открива да није лако пронаћи посао који му одговара.
+              <br/><br/>
+          Када већ почне да губи наду, сусрет са комшиницом доноси му неочекивано пријатељство и нову прилику.<br/> Ова духовита и маштовита прича подсећа нас да никада није касно за нови почетак и остварење жеља – како сопствених, тако и туђих. Уз ведре и занимљиве илустрације Серђа Оливотија, књига доноси једну лепу причу о пријатељству, истрајности и проналажењу свог места у свету.
+<br/><br/>
            
               📖 Препоручује Градска библиотека „Атанасије Стојковић“ Рума.
             </p></Col>
