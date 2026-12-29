@@ -16,7 +16,7 @@ import {
   Navbar,
   NavDropdown
 } from 'react-bootstrap';
-
+import Snowfall from './Snowfall';
 import Contact from './components/Contact';
 import Home from './components/Home';
 import History from './components/AboutAs/History';
@@ -110,7 +110,7 @@ function InnerApp() {
   return (
 
     <>
-
+<Snowfall />
       {/* =================================================
           TOP INFORMATION BAR
       ================================================= */}

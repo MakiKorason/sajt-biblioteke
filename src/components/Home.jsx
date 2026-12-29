@@ -28,6 +28,7 @@ import {
 } from 'react-icons/fa';
 
 import { Helmet } from 'react-helmet-async';
+import Isidora from '../images/Isidora.jpg'
 import veruj from '../images/veruj.jpg'
 import ImageModal from './ImageModal';
 import AnimatedCard from './Department/AnimatedCard';
@@ -89,7 +90,12 @@ const Home = () => {
 
   const events = useMemo(
     () => ({
-
+'2027-01-05': {
+        image: Isidora,
+        title: 'Дечија радионица',
+        date: '5.1.2027.',
+        category: 'Промоција књиге'
+      },
      '2026-12-28': {
         image: vestackaInteligencija,
         title: 'Вештачка интелигенција',
@@ -277,11 +283,12 @@ const Home = () => {
     () => [
       {
         image: biblioteka,
-        alt: 'Зграда Градске библиотеке у Руми',
-        title: 'ЗГРАДА ГРАДСКЕ БИБЛИОТЕКЕ',
+        // alt: 'Зграда Градске библиотеке у Руми',
+        // title: 'ЗГРАДА ГРАДСКЕ БИБЛИОТЕКЕ',
+        text: ' ❄️Градска библиотека „Атанасије Стојковић” из Руме жели вам да нова година буде испуњена здрављем, љубављу, радошћу и лепим тренуцима. Нека вам сваки дан донесе нову инспирацију, лепе приче, остварене жеље и понеку чаролију између корица омиљене књиге. Хвала вам што сте и ове године били део наше библиотечке приче. **Срећна и успешна 2027. година!** ❤️📚',
 
-        text:
-        ' Као споменик културе, зграда Градске библиотеке представља драгоцено сведочанство прошлости, док јој библиотечка делатност даје нови живот и чини је важним културним средиштем локалне заједнице.',
+        // text:
+        // ' Као споменик културе, зграда Градске библиотеке представља драгоцено сведочанство прошлости, док јој библиотечка делатност даје нови живот и чини је важним културним средиштем локалне заједнице.',
    
           button: null
       },
@@ -801,7 +808,7 @@ const Home = () => {
                 NAJAVA
             ============================================== */}
                
-            <Col lg={7}>
+            <Col lg={7} className="text-center">
         
               <div className="compact-events-board h-100">
 
@@ -814,14 +821,14 @@ const Home = () => {
                     </span>
 
                     <h3>
-                      Предстојећи догађаји
+                      Предстојећи догађај
                     </h3>
 
                   </div>
 
                    <div className="upcoming-date">
                           <strong>
-             28. децембар
+  5. јануар 2027.
                     </strong>
 
 
@@ -873,8 +880,8 @@ const Home = () => {
       className="compact-event-image"
       onClick={() =>
         handleImageClick(
-          vestackaInteligencija,
-          'Вештачка интелигенција'
+          Isidora,
+          'Дечија радионица'
         )
       }
       role="button"
@@ -883,48 +890,19 @@ const Home = () => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           handleImageClick(
-            vestackaInteligencija,
-            'Вештачка интелигенција'
+            Isidora,
+            'Дечија радионица'
           );
         }
       }}
     >
       <img
-        src={vestackaInteligencija}
-        alt="Вештачка интелигенција — 28. децембар"
+        src={Isidora}
+        alt="Дечија радионица — 5. јануар 2027."
         loading="lazy"
       />
 
-      <div className="image-zoom">
-        <FaSearchPlus />
-      </div>
-    </div>
-    <div
-      className="compact-event-image"
-      onClick={() =>
-        handleImageClick(
-          kolonija,
-          '9. Румска књижевна колонија'
-        )
-      }
-      role="button"
-      tabIndex={0}
-      onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          handleImageClick(
-            kolonija,
-            '9. Румска књижевна колонија'
-          );
-        }
-      }}
-    >
-      <img
-        src={kolonija}
-        alt="9. Румска књижевна колонија — 22. децембар"
-        loading="lazy"
-      />
-
+     
       <div className="image-zoom">
         <FaSearchPlus />
       </div>

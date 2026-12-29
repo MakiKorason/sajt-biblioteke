@@ -1,0 +1,46 @@
+
+.snowfall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.snowflake {
+  position: absolute;
+  top: -30px;
+  display: block;
+  color: #fff;
+  text-shadow:
+    0 0 4px rgba(255, 255, 255, 0.9),
+    0 0 9px rgba(190, 220, 255, 0.8),
+    0 0 15px rgba(255, 255, 255, 0.5);
+  animation: elegant-snowfall linear infinite;
+  will-change: transform;
+  user-select: none;
+}
+
+@keyframes elegant-snowfall {
+  0% {
+    transform: translate3d(0, -30px, 0) rotate(var(--rotation));
+  }
+
+  50% {
+    transform: translate3d(var(--drift), 50vh, 0)
+      rotate(calc(var(--rotation) + 180deg));
+  }
+
+  100% {
+    transform: translate3d(0, 105vh, 0)
+      rotate(calc(var(--rotation) + 360deg));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    display: none;
+  }
+}
