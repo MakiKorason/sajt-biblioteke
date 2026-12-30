@@ -910,7 +910,60 @@ const Recommendations =()=>{
         </Row>
 
             )}
-            
+               {activeKeyNaucno === 'decembar' && (
+            <Row>
+          <Col xs={12} md={4} lg={4} className="text-center mt-2 mt-md-0">
+       
+              <img
+                src="https://static.kupindoslike.com/Luka-Miceta-Despot-Stefan-Lazarevic_slika_O_175196939.jpg"
+                alt="Деспот Стефан Лазаревић"
+                loading="lazy"
+                width="380"
+                height="570"
+                itemProp="image"
+                referrerPolicy="no-referrer"
+                style={{
+                  width: '100%',
+                  maxWidth: 'min(100%, 420px)',
+                  height: 'auto',
+                  display: 'block',
+                  margin: '0 auto',
+                  marginTop: '1rem'
+                }}
+              />
+          
+          
+          </Col>
+          <Col xs={12} md={8} lg={8}>
+            <p className='container-text'>
+              <strong>Аутор:</strong> Лука Мичета<br/>
+              <strong>Наслов:</strong> „Деспот Стефан Лазаревић - биографија првог Београђанина“<br/><br/>
+            На страницама ове биографије оживљава једна од најзначајнијих личности српске средњовековне историје. Лука Мичета представља живот и владавину деспота Стефана Лазаревића, од тешког наслеђа Косовске битке и сложених политичких прилика до изградње снажне српске деспотовине. Кроз причу о његовим војним подвизима, дипломатским вештинама и односима са великим силама тог времена, упознајемо владара који је успео да сачува и ојача српску државу у једном од најизазовнијих периода њене историје. Посебна пажња посвећена је и Стефановој љубави према књижевности и уметности, његовом књижевном стваралаштву и задужбини Манасији. Препоручујемо свима који желе боље да упознају српску историју и личност деспота Стефана Лазаревића.
+
+            </p>
+            <Button
+              variant="secondary"
+              href="https://plus.cobiss.net/cobiss/sr/sr/search/cobib?lib=gbru&q=%D0%9F%D0%B8%D1%82%D0%B5%D1%80+%D0%9E%27%D0%94%D0%BE%D0%BD%D0%B5%D0%BB"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Остала дела Владете Јеротића у фонду библиотеке"
+              style={{ marginTop: '0.5rem' }}
+            >
+              Остала дела овог аутора која поседује наша библиотека
+            </Button>
+              <div
+              style={{
+                width: '100%',
+                maxWidth: '800px',
+                margin: '1.5rem auto',
+              }}
+            >
+          
+            </div>
+          </Col>
+        </Row>
+
+            )}
              {activeKeyNaucno === 'novembar' && (
             <Row>
           <Col xs={12} md={4} lg={4} className="text-center mt-2 mt-md-0">
